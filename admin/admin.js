@@ -500,7 +500,7 @@
       setTimeout(() => $("#tokenDlg").close(), 700);
     } catch (e) {
       token = prev;
-      m.textContent = e.status === 401 ? "GitHub didn't accept that key. Copy it again." : e.status === 404 ? "That key can't see the Portfolio_Website repository. Check “Repository access”." : e.message;
+      m.textContent = e.status === 401 ? "GitHub didn't accept that key. Copy it again." : e.status === 404 ? "That key can't see the ProjectTain repository. Check “Repository access”." : e.message;
       m.className = "small bad";
     }
   });
