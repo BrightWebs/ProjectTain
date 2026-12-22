@@ -9,7 +9,7 @@
   "use strict";
 
   // ---------------------------------------------------------------- settings
-  const OWNER = "hhike906", REPO = "Portfolio_Website", BRANCH = "main";
+  const OWNER = "BrightWebs", REPO = "ProjectTain", BRANCH = "main";
   const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
   const TOKEN_KEY = "hh-admin-token", DRAFT_KEY = "hh-admin-draft-v1";
 
